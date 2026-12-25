@@ -1,0 +1,138 @@
+import { PRICE_CENTS } from "../lib/prices.js";
+import { isUuid, json, parseJson, providerFetch, providerHeaders, publicOrder, reserveProviderSlot, uuid } from "../lib/http.js";
+
+const API = "https://blackpix.site/api/integrations/v1";
+
+function retrySeconds(value) {
+  if (!value) return 60;
+  const seconds = Number(value);
+  if (Number.isFinite(seconds) && seconds >= 0) return Math.min(86400, Math.ceil(seconds));
+  const dateSeconds = Math.ceil((Date.parse(value) - Date.now()) / 1000);
+  return Number.isFinite(dateSeconds) ? Math.max(1, Math.min(86400, dateSeconds)) : 60;
+}
+
+function normalizeItems(value) {
+  if (!Array.isArray(value) || value.length < 1 || value.length > 50) return null;
+  const merged = new Map();
+  for (const entry of value) {
+    if (!entry || typeof entry !== "object" || Array.isArray(entry) ||
+        Object.keys(entry).some(key => !["productId", "quantity"].includes(key))) return null;
+    const { productId, quantity } = entry;
+    if (typeof productId !== "string" || !PRICE_CENTS.has(productId) ||
+        !Number.isInteger(quantity) || quantity < 1 || quantity > 99) return null;
+    merged.set(productId, (merged.get(productId) || 0) + quantity);
+  }
+  if ([...merged.values()].some(quantity => quantity > 99)) return null;
+  return [...merged].sort(([a], [b]) => a.localeCompare(b)).map(([productId, quantity]) => ({ productId, quantity }));
+}
+
+function totalCents(items) {
+  return items.reduce((total, item) => total + PRICE_CENTS.get(item.productId) * item.quantity, 0);
+}
+
+async function loadOrder(db, id) {
+  return db.prepare("SELECT * FROM orders WHERE id = ?").bind(id).first();
+}
+
+async function startProviderDeposit(order, env) {
+  if (!env.BLACKPIX_API_KEY || !env.BLACKPIX_API_KEY.startsWith("bpx_live_")) {
+    return json({ error: "O pagamento ainda não está configurado." }, 503);
+  }
+  const description = `Pedido ${order.id.slice(0, 8)}`;
+  if (!await reserveProviderSlot(env.DB)) {
+    const seconds = 60 - Math.floor((Date.now() % 60000) / 1000);
+    const retryAt = new Date(Date.now() + seconds * 1000).toISOString();
+    await env.DB.prepare("UPDATE orders SET retry_after_at = ?, updated_at = datetime('now') WHERE id = ?")
+      .bind(retryAt, order.id).run();
+    return json({ error: "Limite temporário da integração. Aguarde antes de tentar novamente." }, 429,
+      { "retry-after": String(seconds) });
+  }
+  let response;
+  try {
+    response = await providerFetch(`${API}/deposits`, {
+      method: "POST",
+      headers: providerHeaders(env.BLACKPIX_API_KEY, order.idempotency_key),
+      body: JSON.stringify({ amountCents: order.amount_cents, description })
+    });
+  } catch {
+    return json({ error: "Não foi possível confirmar a cobrança. Tente novamente." }, 503);
+  }
+
+  if (response.status === 429) {
+    const seconds = retrySeconds(response.headers.get("retry-after"));
+    const retryAt = new Date(Date.now() + seconds * 1000).toISOString();
+    await env.DB.prepare("UPDATE orders SET retry_after_at = ?, updated_at = datetime('now') WHERE id = ?")
+      .bind(retryAt, order.id).run();
+    return json({ error: "Limite temporário da API. Aguarde antes de tentar novamente." }, 429,
+      { "retry-after": String(seconds) });
+  }
+  if (response.status === 503) return json({ error: "A API está temporariamente indisponível. Tente novamente." }, 503);
+  if (![200, 201].includes(response.status)) {
+    await env.DB.prepare("UPDATE orders SET status = 'failed', updated_at = datetime('now') WHERE id = ? AND status = 'creating'")
+      .bind(order.id).run();
+    const status = [400, 401, 403].includes(response.status) ? response.status : 502;
+    return json({ error: status === 401 || status === 403 ? "A integração de pagamento precisa ser verificada." : "A API não aceitou a cobrança." }, status);
+  }
+
+  let payload;
+  try { payload = await response.json(); } catch { return json({ error: "Resposta inválida da API de pagamento." }, 502); }
+  const deposit = payload?.success === true ? payload.deposit : null;
+  if (!deposit || typeof deposit.id !== "string" || deposit.requestId !== order.idempotency_key ||
+      deposit.amountCents !== order.amount_cents || deposit.status !== "pending") {
+    return json({ error: "A resposta da API não corresponde ao pedido." }, 502);
+  }
+  if (deposit.status === "pending" && (typeof deposit.pixCopyPasteCode !== "string" || !deposit.pixCopyPasteCode)) {
+    return json({ error: "A API não retornou o código Pix da cobrança." }, 502);
+  }
+
+  await env.DB.prepare(`UPDATE orders SET deposit_id = ?, status = ?, pix_code = ?, expires_at = ?, paid_at = ?, updated_at = datetime('now')
+    WHERE id = ? AND idempotency_key = ?`)
+    .bind(deposit.id, deposit.status, deposit.status === "pending" ? deposit.pixCopyPasteCode : null,
+      deposit.expiresAt || null, null, order.id, order.idempotency_key).run();
+  return json(publicOrder(await loadOrder(env.DB, order.id)), response.status);
+}
+
+export async function onRequestPost({ request, env }) {
+  if (!env.DB) return json({ error: "Banco D1 não configurado." }, 503);
+  if (!/^application\/json(?:\s*;|$)/i.test(request.headers.get("content-type") || "")) {
+    return json({ error: "Content-Type deve ser application/json." }, 415);
+  }
+  let input;
+  try { input = await parseJson(request); }
+  catch (error) { return json({ error: error.message === "body_too_large" ? "Pedido muito grande." : "JSON inválido." }, 400); }
+  if (!input || typeof input !== "object" || Array.isArray(input) ||
+      Object.keys(input).some(key => !["clientRequestId", "items"].includes(key)) ||
+      !isUuid(input.clientRequestId)) return json({ error: "Pedido inválido." }, 400);
+  const items = normalizeItems(input.items);
+  if (!items) return json({ error: "Produtos ou quantidades inválidos." }, 400);
+  const amountCents = totalCents(items);
+  if (!Number.isSafeInteger(amountCents) || amountCents <= 0) return json({ error: "Total inválido." }, 400);
+
+  let order = await env.DB.prepare("SELECT * FROM orders WHERE client_request_id = ?").bind(input.clientRequestId).first();
+  const itemsJson = JSON.stringify(items);
+  if (order && (order.items_json !== itemsJson || order.amount_cents !== amountCents)) {
+    return json({ error: "Esta tentativa já está associada a outro pedido." }, 409);
+  }
+  if (!order) {
+    const id = uuid();
+    await env.DB.prepare(`INSERT OR IGNORE INTO orders
+      (id, client_request_id, idempotency_key, items_json, amount_cents, status, created_at, updated_at)
+      VALUES (?, ?, ?, ?, ?, 'creating', datetime('now'), datetime('now'))`)
+      .bind(id, input.clientRequestId, uuid(), itemsJson, amountCents).run();
+    order = await env.DB.prepare("SELECT * FROM orders WHERE client_request_id = ?").bind(input.clientRequestId).first();
+  }
+  if (!order) return json({ error: "Não foi possível salvar o pedido." }, 500);
+  if (order.retry_after_at && Date.parse(order.retry_after_at) > Date.now()) {
+    const seconds = Math.max(1, Math.ceil((Date.parse(order.retry_after_at) - Date.now()) / 1000));
+    return json({ error: "Limite temporário da API. Aguarde antes de tentar novamente." }, 429,
+      { "retry-after": String(seconds) });
+  }
+  if (order.retry_after_at) {
+    await env.DB.prepare("UPDATE orders SET retry_after_at = NULL WHERE id = ?").bind(order.id).run();
+  }
+  if (order.deposit_id || order.status === "paid" || ["expired", "cancelled"].includes(order.status)) {
+    return json(publicOrder(order));
+  }
+  if (order.status === "failed") return json({ error: "Esta tentativa de cobrança falhou. Inicie uma nova tentativa." }, 409);
+  return startProviderDeposit(order, env);
+}
