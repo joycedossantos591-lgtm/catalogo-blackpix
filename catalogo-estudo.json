@@ -1,0 +1,3785 @@
+[
+  {
+    "categoria": "Supermercado",
+    "produtos": [
+      {
+        "id": "2-1",
+        "nome": "Arroz agulhinha 5 kg",
+        "precoReferenciaBRL": 29,
+        "recomendados": [
+          "2-2",
+          "2-3",
+          "2-4",
+          "2-5",
+          "2-6",
+          "2-7",
+          "2-8",
+          "2-9",
+          "2-10"
+        ],
+        "imagem": "fotos/2-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "2-2",
+        "nome": "Feijão carioca 1 kg",
+        "precoReferenciaBRL": 10,
+        "recomendados": [
+          "2-1",
+          "2-3",
+          "2-4",
+          "2-5",
+          "2-6",
+          "2-7",
+          "2-8",
+          "2-9",
+          "2-10"
+        ],
+        "imagem": "fotos/2-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "2-3",
+        "nome": "Café torrado e moído 500 g",
+        "precoReferenciaBRL": 32,
+        "recomendados": [
+          "2-1",
+          "2-2",
+          "2-4",
+          "2-5",
+          "2-6",
+          "2-7",
+          "2-8",
+          "2-9",
+          "2-10"
+        ],
+        "imagem": "fotos/2-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "2-4",
+        "nome": "Azeite extravirgem 500 ml",
+        "precoReferenciaBRL": 47,
+        "recomendados": [
+          "2-1",
+          "2-2",
+          "2-3",
+          "2-5",
+          "2-6",
+          "2-7",
+          "2-8",
+          "2-9",
+          "2-10"
+        ],
+        "imagem": "fotos/2-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "2-5",
+        "nome": "Macarrão espaguete 500 g",
+        "precoReferenciaBRL": 8,
+        "recomendados": [
+          "2-1",
+          "2-2",
+          "2-3",
+          "2-4",
+          "2-6",
+          "2-7",
+          "2-8",
+          "2-9",
+          "2-10"
+        ],
+        "imagem": "fotos/2-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "2-6",
+        "nome": "Aveia em flocos 450 g",
+        "precoReferenciaBRL": 14,
+        "recomendados": [
+          "2-1",
+          "2-2",
+          "2-3",
+          "2-4",
+          "2-5",
+          "2-7",
+          "2-8",
+          "2-9",
+          "2-10"
+        ],
+        "imagem": "fotos/2-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "2-7",
+        "nome": "Molho de tomate 300 g",
+        "precoReferenciaBRL": 6,
+        "recomendados": [
+          "2-1",
+          "2-2",
+          "2-3",
+          "2-4",
+          "2-5",
+          "2-6",
+          "2-8",
+          "2-9",
+          "2-10"
+        ],
+        "imagem": "fotos/2-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "2-8",
+        "nome": "Leite integral UHT 1 L",
+        "precoReferenciaBRL": 7,
+        "recomendados": [
+          "2-1",
+          "2-2",
+          "2-3",
+          "2-4",
+          "2-5",
+          "2-6",
+          "2-7",
+          "2-9",
+          "2-10"
+        ],
+        "imagem": "fotos/2-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "2-9",
+        "nome": "Farinha de trigo 1 kg",
+        "precoReferenciaBRL": 8,
+        "recomendados": [
+          "2-1",
+          "2-2",
+          "2-3",
+          "2-4",
+          "2-5",
+          "2-6",
+          "2-7",
+          "2-8",
+          "2-10"
+        ],
+        "imagem": "fotos/2-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "2-10",
+        "nome": "Chocolate amargo 80 g",
+        "precoReferenciaBRL": 12,
+        "recomendados": [
+          "2-1",
+          "2-2",
+          "2-3",
+          "2-4",
+          "2-5",
+          "2-6",
+          "2-7",
+          "2-8",
+          "2-9"
+        ],
+        "imagem": "fotos/2-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Tecnologia",
+    "produtos": [
+      {
+        "id": "3-1",
+        "nome": "Smart TV Britânia 32″ Dolby Áudio Hdr10 Roku TV B32CRB",
+        "precoReferenciaBRL": 849,
+        "imagem": "assets/cb9af0d6035c8a0d83.webp",
+        "especificacoes": [
+          "Google Assistant Embutido.",
+          "Conta com wi-fi.",
+          "Possui 2 portas HDMI.",
+          "Equipado com conexão USB.",
+          "Inclui controle remoto.",
+          "Dimensões: 71.5cm de largura, 42.2cm de altura e 8.5cm de profundidade."
+        ],
+        "recomendados": [
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-9",
+          "3-10"
+        ]
+      },
+      {
+        "id": "3-2",
+        "nome": "Smart TV AIWA 32” Android HD Borda Ultrafina HDR10 Dolby Áudio AWS-TV-32-BL-02-A",
+        "precoReferenciaBRL": 899,
+        "imagem": "assets/339a36344ce79ec913.webp",
+        "recomendados": [
+          "3-1",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-9",
+          "3-10"
+        ]
+      },
+      {
+        "id": "3-3",
+        "nome": "Jokben Smart Tv 32 Polegadas 100/240v Android Tv De Hd 60hz",
+        "precoReferenciaBRL": 699,
+        "imagem": "assets/fec67ee08cbaeca7ac.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-9",
+          "3-10"
+        ]
+      },
+      {
+        "id": "3-4",
+        "nome": "Tv 24 Polegadas Hd Digital Hdmi Usb Av Rf Vga Audio Pc",
+        "precoReferenciaBRL": 499,
+        "imagem": "assets/cd39fbb227a40589af.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-9",
+          "3-10"
+        ]
+      },
+      {
+        "id": "3-5",
+        "nome": "Tv 32 Polegadas Digital Led Hd Hdmi Usb",
+        "precoReferenciaBRL": 629,
+        "imagem": "assets/ca324d3e2a65fa51ba.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-9",
+          "3-10"
+        ]
+      },
+      {
+        "id": "3-6",
+        "nome": "Smart TV 40S5045/78G Série 5045 Full HD 40\" Roku AOC Bivolt",
+        "precoReferenciaBRL": 1299,
+        "imagem": "assets/3098d128568c61b0dc.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-7",
+          "3-8",
+          "3-9",
+          "3-10"
+        ]
+      },
+      {
+        "id": "3-7",
+        "nome": "Smart Tv Hq 32 Hd Android 12 Design Slim Hqs32nkhm",
+        "precoReferenciaBRL": 779,
+        "imagem": "assets/fd75c5e3b5f86d9037.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-8",
+          "3-9",
+          "3-10"
+        ]
+      },
+      {
+        "id": "3-8",
+        "nome": "Smart Tv Tagee 32 60 Hz, Wi-fi, Hdmi",
+        "precoReferenciaBRL": 749,
+        "imagem": "assets/35362f7cab4095f764.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-9",
+          "3-10"
+        ]
+      },
+      {
+        "id": "3-9",
+        "nome": "Smart TV AIWA 43” Android Full HD Borda Ultrafina HDR10 Dolby Áudio AWS-TV-43-BL-02-A",
+        "precoReferenciaBRL": 1449,
+        "imagem": "assets/d4b2ccc52d64422c09.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-10"
+        ]
+      },
+      {
+        "id": "3-10",
+        "nome": "Smart Tv 32 Polegadas Hd Roku Dolby Audio B32kra Britânia",
+        "precoReferenciaBRL": 879,
+        "imagem": "assets/61f7696911771b8569.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-9"
+        ]
+      },
+      {
+        "id": "3-extra-1",
+        "nome": "Smart Tv 32 Polegadas Led Hd Android 14 Wifi 100/240v Dolby",
+        "precoReferenciaBRL": 870,
+        "imagem": "assets/856c5f454cba3eed00.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-9"
+        ]
+      },
+      {
+        "id": "3-extra-2",
+        "nome": "Smart Tv Jokben 32 Polegadas Hd Led Android Wi-fi Hdmi Usb",
+        "precoReferenciaBRL": 959,
+        "imagem": "assets/aa1871ffe0155213ac.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-9"
+        ]
+      },
+      {
+        "id": "3-extra-3",
+        "nome": "Tv Portátil Smart 19 Pol Android 14 Bateria Hdmi Usb Netflix",
+        "precoReferenciaBRL": 869.99,
+        "imagem": "assets/4e6553ecdbd96c8b74.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-9"
+        ]
+      },
+      {
+        "id": "3-extra-4",
+        "nome": "Smart Tv Led 32 Polegadas Phq Hd Hqstv32",
+        "precoReferenciaBRL": 1078,
+        "imagem": "assets/569ab499d51ee8065c.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-9"
+        ]
+      },
+      {
+        "id": "3-extra-5",
+        "nome": "Jokben Smart Tv Full Hd 43 Polegadas 100/240v Android Wifi",
+        "precoReferenciaBRL": 1379,
+        "imagem": "assets/8c4b58f8c5cde5945c.webp",
+        "recomendados": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3-4",
+          "3-5",
+          "3-6",
+          "3-7",
+          "3-8",
+          "3-9"
+        ]
+      }
+    ]
+  },
+  {
+    "categoria": "Casa e Móveis",
+    "produtos": [
+      {
+        "id": "4-1",
+        "nome": "Estante modular de cinco prateleiras",
+        "precoReferenciaBRL": 329,
+        "recomendados": [
+          "4-2",
+          "4-3",
+          "4-4",
+          "4-5",
+          "4-6",
+          "4-7",
+          "4-8",
+          "4-9",
+          "4-10"
+        ],
+        "imagem": "fotos/4-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "4-2",
+        "nome": "Sofá de três lugares",
+        "precoReferenciaBRL": 1999,
+        "recomendados": [
+          "4-1",
+          "4-3",
+          "4-4",
+          "4-5",
+          "4-6",
+          "4-7",
+          "4-8",
+          "4-9",
+          "4-10"
+        ],
+        "imagem": "fotos/4-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "4-3",
+        "nome": "Mesa de jantar redonda",
+        "precoReferenciaBRL": 699,
+        "recomendados": [
+          "4-1",
+          "4-2",
+          "4-4",
+          "4-5",
+          "4-6",
+          "4-7",
+          "4-8",
+          "4-9",
+          "4-10"
+        ],
+        "imagem": "fotos/4-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "4-4",
+        "nome": "Cadeira estofada para sala",
+        "precoReferenciaBRL": 289,
+        "recomendados": [
+          "4-1",
+          "4-2",
+          "4-3",
+          "4-5",
+          "4-6",
+          "4-7",
+          "4-8",
+          "4-9",
+          "4-10"
+        ],
+        "imagem": "fotos/4-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "4-5",
+        "nome": "Armário de serviço com duas portas",
+        "precoReferenciaBRL": 479,
+        "recomendados": [
+          "4-1",
+          "4-2",
+          "4-3",
+          "4-4",
+          "4-6",
+          "4-7",
+          "4-8",
+          "4-9",
+          "4-10"
+        ],
+        "imagem": "fotos/4-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "4-6",
+        "nome": "Cama de casal com cabeceira",
+        "precoReferenciaBRL": 999,
+        "recomendados": [
+          "4-1",
+          "4-2",
+          "4-3",
+          "4-4",
+          "4-5",
+          "4-7",
+          "4-8",
+          "4-9",
+          "4-10"
+        ],
+        "imagem": "fotos/4-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "4-7",
+        "nome": "Mesa de cabeceira com gaveta",
+        "precoReferenciaBRL": 199,
+        "recomendados": [
+          "4-1",
+          "4-2",
+          "4-3",
+          "4-4",
+          "4-5",
+          "4-6",
+          "4-8",
+          "4-9",
+          "4-10"
+        ],
+        "imagem": "fotos/4-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "4-8",
+        "nome": "Luminária de piso",
+        "precoReferenciaBRL": 169,
+        "recomendados": [
+          "4-1",
+          "4-2",
+          "4-3",
+          "4-4",
+          "4-5",
+          "4-6",
+          "4-7",
+          "4-9",
+          "4-10"
+        ],
+        "imagem": "fotos/4-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "4-9",
+        "nome": "Espelho de parede oval",
+        "precoReferenciaBRL": 119,
+        "recomendados": [
+          "4-1",
+          "4-2",
+          "4-3",
+          "4-4",
+          "4-5",
+          "4-6",
+          "4-7",
+          "4-8",
+          "4-10"
+        ],
+        "imagem": "fotos/4-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "4-10",
+        "nome": "Banco de madeira para varanda",
+        "precoReferenciaBRL": 279,
+        "recomendados": [
+          "4-1",
+          "4-2",
+          "4-3",
+          "4-4",
+          "4-5",
+          "4-6",
+          "4-7",
+          "4-8",
+          "4-9"
+        ],
+        "imagem": "fotos/4-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Eletrodomésticos",
+    "produtos": [
+      {
+        "id": "5-1",
+        "nome": "Air fryer digital 5 L",
+        "precoReferenciaBRL": 399,
+        "recomendados": [
+          "5-2",
+          "5-3",
+          "5-4",
+          "5-5",
+          "5-6",
+          "5-7",
+          "5-8",
+          "5-9",
+          "5-10"
+        ],
+        "imagem": "fotos/5-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "5-2",
+        "nome": "Geladeira duplex 380 L",
+        "precoReferenciaBRL": 2899,
+        "recomendados": [
+          "5-1",
+          "5-3",
+          "5-4",
+          "5-5",
+          "5-6",
+          "5-7",
+          "5-8",
+          "5-9",
+          "5-10"
+        ],
+        "imagem": "fotos/5-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "5-3",
+        "nome": "Micro-ondas 30 L",
+        "precoReferenciaBRL": 629,
+        "recomendados": [
+          "5-1",
+          "5-2",
+          "5-4",
+          "5-5",
+          "5-6",
+          "5-7",
+          "5-8",
+          "5-9",
+          "5-10"
+        ],
+        "imagem": "fotos/5-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "5-4",
+        "nome": "Lavadora de roupas 12 kg",
+        "precoReferenciaBRL": 1899,
+        "recomendados": [
+          "5-1",
+          "5-2",
+          "5-3",
+          "5-5",
+          "5-6",
+          "5-7",
+          "5-8",
+          "5-9",
+          "5-10"
+        ],
+        "imagem": "fotos/5-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "5-5",
+        "nome": "Aspirador vertical 2 em 1",
+        "precoReferenciaBRL": 299,
+        "recomendados": [
+          "5-1",
+          "5-2",
+          "5-3",
+          "5-4",
+          "5-6",
+          "5-7",
+          "5-8",
+          "5-9",
+          "5-10"
+        ],
+        "imagem": "fotos/5-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "5-6",
+        "nome": "Liquidificador 1,5 L",
+        "precoReferenciaBRL": 149,
+        "recomendados": [
+          "5-1",
+          "5-2",
+          "5-3",
+          "5-4",
+          "5-5",
+          "5-7",
+          "5-8",
+          "5-9",
+          "5-10"
+        ],
+        "imagem": "fotos/5-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "5-7",
+        "nome": "Batedeira planetária 4 L",
+        "precoReferenciaBRL": 479,
+        "recomendados": [
+          "5-1",
+          "5-2",
+          "5-3",
+          "5-4",
+          "5-5",
+          "5-6",
+          "5-8",
+          "5-9",
+          "5-10"
+        ],
+        "imagem": "fotos/5-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "5-8",
+        "nome": "Cafeteira elétrica 30 xícaras",
+        "precoReferenciaBRL": 139,
+        "recomendados": [
+          "5-1",
+          "5-2",
+          "5-3",
+          "5-4",
+          "5-5",
+          "5-6",
+          "5-7",
+          "5-9",
+          "5-10"
+        ],
+        "imagem": "fotos/5-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "5-9",
+        "nome": "Ventilador de coluna 40 cm",
+        "precoReferenciaBRL": 229,
+        "recomendados": [
+          "5-1",
+          "5-2",
+          "5-3",
+          "5-4",
+          "5-5",
+          "5-6",
+          "5-7",
+          "5-8",
+          "5-10"
+        ],
+        "imagem": "fotos/5-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "5-10",
+        "nome": "Purificador de água compacto",
+        "precoReferenciaBRL": 499,
+        "recomendados": [
+          "5-1",
+          "5-2",
+          "5-3",
+          "5-4",
+          "5-5",
+          "5-6",
+          "5-7",
+          "5-8",
+          "5-9"
+        ],
+        "imagem": "fotos/5-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Esportes e Fitness",
+    "produtos": [
+      {
+        "id": "6-1",
+        "nome": "Tapete de ioga 6 mm",
+        "precoReferenciaBRL": 69,
+        "recomendados": [
+          "6-2",
+          "6-3",
+          "6-4",
+          "6-5",
+          "6-6",
+          "6-7",
+          "6-8",
+          "6-9",
+          "6-10"
+        ],
+        "imagem": "fotos/6-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "6-2",
+        "nome": "Corda de pular ajustável",
+        "precoReferenciaBRL": 39,
+        "recomendados": [
+          "6-1",
+          "6-3",
+          "6-4",
+          "6-5",
+          "6-6",
+          "6-7",
+          "6-8",
+          "6-9",
+          "6-10"
+        ],
+        "imagem": "fotos/6-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "6-3",
+        "nome": "Par de halteres 3 kg",
+        "precoReferenciaBRL": 89,
+        "recomendados": [
+          "6-1",
+          "6-2",
+          "6-4",
+          "6-5",
+          "6-6",
+          "6-7",
+          "6-8",
+          "6-9",
+          "6-10"
+        ],
+        "imagem": "fotos/6-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "6-4",
+        "nome": "Kit faixas de resistência",
+        "precoReferenciaBRL": 49,
+        "recomendados": [
+          "6-1",
+          "6-2",
+          "6-3",
+          "6-5",
+          "6-6",
+          "6-7",
+          "6-8",
+          "6-9",
+          "6-10"
+        ],
+        "imagem": "fotos/6-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "6-5",
+        "nome": "Bola de futebol de campo",
+        "precoReferenciaBRL": 109,
+        "recomendados": [
+          "6-1",
+          "6-2",
+          "6-3",
+          "6-4",
+          "6-6",
+          "6-7",
+          "6-8",
+          "6-9",
+          "6-10"
+        ],
+        "imagem": "fotos/6-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "6-6",
+        "nome": "Raquete de tênis de mesa",
+        "precoReferenciaBRL": 59,
+        "recomendados": [
+          "6-1",
+          "6-2",
+          "6-3",
+          "6-4",
+          "6-5",
+          "6-7",
+          "6-8",
+          "6-9",
+          "6-10"
+        ],
+        "imagem": "fotos/6-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "6-7",
+        "nome": "Garrafa esportiva 750 ml",
+        "precoReferenciaBRL": 39,
+        "recomendados": [
+          "6-1",
+          "6-2",
+          "6-3",
+          "6-4",
+          "6-5",
+          "6-6",
+          "6-8",
+          "6-9",
+          "6-10"
+        ],
+        "imagem": "fotos/6-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "6-8",
+        "nome": "Luvas de treino",
+        "precoReferenciaBRL": 54,
+        "recomendados": [
+          "6-1",
+          "6-2",
+          "6-3",
+          "6-4",
+          "6-5",
+          "6-6",
+          "6-7",
+          "6-9",
+          "6-10"
+        ],
+        "imagem": "fotos/6-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "6-9",
+        "nome": "Bola de vôlei de praia",
+        "precoReferenciaBRL": 77,
+        "recomendados": [
+          "6-1",
+          "6-2",
+          "6-3",
+          "6-4",
+          "6-5",
+          "6-6",
+          "6-7",
+          "6-8",
+          "6-10"
+        ],
+        "imagem": "fotos/6-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "6-10",
+        "nome": "Roda abdominal",
+        "precoReferenciaBRL": 64,
+        "recomendados": [
+          "6-1",
+          "6-2",
+          "6-3",
+          "6-4",
+          "6-5",
+          "6-6",
+          "6-7",
+          "6-8",
+          "6-9"
+        ],
+        "imagem": "fotos/6-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Ferramentas",
+    "produtos": [
+      {
+        "id": "7-1",
+        "nome": "Furadeira de impacto 650 W",
+        "precoReferenciaBRL": 279,
+        "recomendados": [
+          "7-2",
+          "7-3",
+          "7-4",
+          "7-5",
+          "7-6",
+          "7-7",
+          "7-8",
+          "7-9",
+          "7-10"
+        ],
+        "imagem": "fotos/7-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "7-2",
+        "nome": "Parafusadeira a bateria 12 V",
+        "precoReferenciaBRL": 269,
+        "recomendados": [
+          "7-1",
+          "7-3",
+          "7-4",
+          "7-5",
+          "7-6",
+          "7-7",
+          "7-8",
+          "7-9",
+          "7-10"
+        ],
+        "imagem": "fotos/7-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "7-3",
+        "nome": "Chave de catraca 1/2″",
+        "precoReferenciaBRL": 89,
+        "recomendados": [
+          "7-1",
+          "7-2",
+          "7-4",
+          "7-5",
+          "7-6",
+          "7-7",
+          "7-8",
+          "7-9",
+          "7-10"
+        ],
+        "imagem": "fotos/7-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "7-4",
+        "nome": "Trena com trava 5 m",
+        "precoReferenciaBRL": 29,
+        "recomendados": [
+          "7-1",
+          "7-2",
+          "7-3",
+          "7-5",
+          "7-6",
+          "7-7",
+          "7-8",
+          "7-9",
+          "7-10"
+        ],
+        "imagem": "fotos/7-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "7-5",
+        "nome": "Alicate universal 8″",
+        "precoReferenciaBRL": 49,
+        "recomendados": [
+          "7-1",
+          "7-2",
+          "7-3",
+          "7-4",
+          "7-6",
+          "7-7",
+          "7-8",
+          "7-9",
+          "7-10"
+        ],
+        "imagem": "fotos/7-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "7-6",
+        "nome": "Jogo de chaves Allen",
+        "precoReferenciaBRL": 35,
+        "recomendados": [
+          "7-1",
+          "7-2",
+          "7-3",
+          "7-4",
+          "7-5",
+          "7-7",
+          "7-8",
+          "7-9",
+          "7-10"
+        ],
+        "imagem": "fotos/7-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "7-7",
+        "nome": "Nível a laser autonivelante",
+        "precoReferenciaBRL": 319,
+        "recomendados": [
+          "7-1",
+          "7-2",
+          "7-3",
+          "7-4",
+          "7-5",
+          "7-6",
+          "7-8",
+          "7-9",
+          "7-10"
+        ],
+        "imagem": "fotos/7-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "7-8",
+        "nome": "Serra tico-tico 500 W",
+        "precoReferenciaBRL": 239,
+        "recomendados": [
+          "7-1",
+          "7-2",
+          "7-3",
+          "7-4",
+          "7-5",
+          "7-6",
+          "7-7",
+          "7-9",
+          "7-10"
+        ],
+        "imagem": "fotos/7-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "7-9",
+        "nome": "Multímetro digital portátil",
+        "precoReferenciaBRL": 89,
+        "recomendados": [
+          "7-1",
+          "7-2",
+          "7-3",
+          "7-4",
+          "7-5",
+          "7-6",
+          "7-7",
+          "7-8",
+          "7-10"
+        ],
+        "imagem": "fotos/7-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "7-10",
+        "nome": "Martelo de unha 27 mm",
+        "precoReferenciaBRL": 58,
+        "recomendados": [
+          "7-1",
+          "7-2",
+          "7-3",
+          "7-4",
+          "7-5",
+          "7-6",
+          "7-7",
+          "7-8",
+          "7-9"
+        ],
+        "imagem": "fotos/7-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Construção",
+    "produtos": [
+      {
+        "id": "8-1",
+        "nome": "Argamassa AC-II 20 kg",
+        "precoReferenciaBRL": 36,
+        "recomendados": [
+          "8-2",
+          "8-3",
+          "8-4",
+          "8-5",
+          "8-6",
+          "8-7",
+          "8-8",
+          "8-9",
+          "8-10"
+        ],
+        "imagem": "fotos/8-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "8-2",
+        "nome": "Rejunte flexível cinza 1 kg",
+        "precoReferenciaBRL": 18,
+        "recomendados": [
+          "8-1",
+          "8-3",
+          "8-4",
+          "8-5",
+          "8-6",
+          "8-7",
+          "8-8",
+          "8-9",
+          "8-10"
+        ],
+        "imagem": "fotos/8-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "8-3",
+        "nome": "Porcelanato acetinado 60 × 60 cm",
+        "precoReferenciaBRL": 89,
+        "recomendados": [
+          "8-1",
+          "8-2",
+          "8-4",
+          "8-5",
+          "8-6",
+          "8-7",
+          "8-8",
+          "8-9",
+          "8-10"
+        ],
+        "imagem": "fotos/8-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "8-4",
+        "nome": "Tinta acrílica branca 18 L",
+        "precoReferenciaBRL": 289,
+        "recomendados": [
+          "8-1",
+          "8-2",
+          "8-3",
+          "8-5",
+          "8-6",
+          "8-7",
+          "8-8",
+          "8-9",
+          "8-10"
+        ],
+        "imagem": "fotos/8-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "8-5",
+        "nome": "Manta impermeabilizante 10 m",
+        "precoReferenciaBRL": 249,
+        "recomendados": [
+          "8-1",
+          "8-2",
+          "8-3",
+          "8-4",
+          "8-6",
+          "8-7",
+          "8-8",
+          "8-9",
+          "8-10"
+        ],
+        "imagem": "fotos/8-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "8-6",
+        "nome": "Torneira de parede para cozinha",
+        "precoReferenciaBRL": 109,
+        "recomendados": [
+          "8-1",
+          "8-2",
+          "8-3",
+          "8-4",
+          "8-5",
+          "8-7",
+          "8-8",
+          "8-9",
+          "8-10"
+        ],
+        "imagem": "fotos/8-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "8-7",
+        "nome": "Ducha elétrica 220 V",
+        "precoReferenciaBRL": 149,
+        "recomendados": [
+          "8-1",
+          "8-2",
+          "8-3",
+          "8-4",
+          "8-5",
+          "8-6",
+          "8-8",
+          "8-9",
+          "8-10"
+        ],
+        "imagem": "fotos/8-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "8-8",
+        "nome": "Conduíte corrugado 25 mm",
+        "precoReferenciaBRL": 59,
+        "recomendados": [
+          "8-1",
+          "8-2",
+          "8-3",
+          "8-4",
+          "8-5",
+          "8-6",
+          "8-7",
+          "8-9",
+          "8-10"
+        ],
+        "imagem": "fotos/8-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "8-9",
+        "nome": "Kit de fechadura interna",
+        "precoReferenciaBRL": 79,
+        "recomendados": [
+          "8-1",
+          "8-2",
+          "8-3",
+          "8-4",
+          "8-5",
+          "8-6",
+          "8-7",
+          "8-8",
+          "8-10"
+        ],
+        "imagem": "fotos/8-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "8-10",
+        "nome": "Painel LED de embutir 18 W",
+        "precoReferenciaBRL": 45,
+        "recomendados": [
+          "8-1",
+          "8-2",
+          "8-3",
+          "8-4",
+          "8-5",
+          "8-6",
+          "8-7",
+          "8-8",
+          "8-9"
+        ],
+        "imagem": "fotos/8-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Indústria e Comércio",
+    "produtos": [
+      {
+        "id": "9-1",
+        "nome": "Balança de plataforma 150 kg",
+        "precoReferenciaBRL": 789,
+        "recomendados": [
+          "9-2",
+          "9-3",
+          "9-4",
+          "9-5",
+          "9-6",
+          "9-7",
+          "9-8",
+          "9-9",
+          "9-10"
+        ],
+        "imagem": "fotos/9-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "9-2",
+        "nome": "Carrinho plataforma 300 kg",
+        "precoReferenciaBRL": 699,
+        "recomendados": [
+          "9-1",
+          "9-3",
+          "9-4",
+          "9-5",
+          "9-6",
+          "9-7",
+          "9-8",
+          "9-9",
+          "9-10"
+        ],
+        "imagem": "fotos/9-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "9-3",
+        "nome": "Compressor de ar 24 L",
+        "precoReferenciaBRL": 899,
+        "recomendados": [
+          "9-1",
+          "9-2",
+          "9-4",
+          "9-5",
+          "9-6",
+          "9-7",
+          "9-8",
+          "9-9",
+          "9-10"
+        ],
+        "imagem": "fotos/9-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "9-4",
+        "nome": "Máquina de solda inversora 160 A",
+        "precoReferenciaBRL": 579,
+        "recomendados": [
+          "9-1",
+          "9-2",
+          "9-3",
+          "9-5",
+          "9-6",
+          "9-7",
+          "9-8",
+          "9-9",
+          "9-10"
+        ],
+        "imagem": "fotos/9-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "9-5",
+        "nome": "Seladora térmica 30 cm",
+        "precoReferenciaBRL": 279,
+        "recomendados": [
+          "9-1",
+          "9-2",
+          "9-3",
+          "9-4",
+          "9-6",
+          "9-7",
+          "9-8",
+          "9-9",
+          "9-10"
+        ],
+        "imagem": "fotos/9-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "9-6",
+        "nome": "Estante de aço com cinco níveis",
+        "precoReferenciaBRL": 469,
+        "recomendados": [
+          "9-1",
+          "9-2",
+          "9-3",
+          "9-4",
+          "9-5",
+          "9-7",
+          "9-8",
+          "9-9",
+          "9-10"
+        ],
+        "imagem": "fotos/9-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "9-7",
+        "nome": "Palete plástico vazado",
+        "precoReferenciaBRL": 129,
+        "recomendados": [
+          "9-1",
+          "9-2",
+          "9-3",
+          "9-4",
+          "9-5",
+          "9-6",
+          "9-8",
+          "9-9",
+          "9-10"
+        ],
+        "imagem": "fotos/9-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "9-8",
+        "nome": "Extrator de pó industrial 30 L",
+        "precoReferenciaBRL": 789,
+        "recomendados": [
+          "9-1",
+          "9-2",
+          "9-3",
+          "9-4",
+          "9-5",
+          "9-6",
+          "9-7",
+          "9-9",
+          "9-10"
+        ],
+        "imagem": "fotos/9-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "9-9",
+        "nome": "Bancada metálica de trabalho",
+        "precoReferenciaBRL": 999,
+        "recomendados": [
+          "9-1",
+          "9-2",
+          "9-3",
+          "9-4",
+          "9-5",
+          "9-6",
+          "9-7",
+          "9-8",
+          "9-10"
+        ],
+        "imagem": "fotos/9-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "9-10",
+        "nome": "Engraxadeira manual 500 ml",
+        "precoReferenciaBRL": 139,
+        "recomendados": [
+          "9-1",
+          "9-2",
+          "9-3",
+          "9-4",
+          "9-5",
+          "9-6",
+          "9-7",
+          "9-8",
+          "9-9"
+        ],
+        "imagem": "fotos/9-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Para seu Negócio",
+    "produtos": [
+      {
+        "id": "10-1",
+        "nome": "Leitor de código de barras USB",
+        "precoReferenciaBRL": 149,
+        "recomendados": [
+          "10-2",
+          "10-3",
+          "10-4",
+          "10-5",
+          "10-6",
+          "10-7",
+          "10-8",
+          "10-9",
+          "10-10"
+        ],
+        "imagem": "fotos/10-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "10-2",
+        "nome": "Impressora térmica 80 mm",
+        "precoReferenciaBRL": 479,
+        "recomendados": [
+          "10-1",
+          "10-3",
+          "10-4",
+          "10-5",
+          "10-6",
+          "10-7",
+          "10-8",
+          "10-9",
+          "10-10"
+        ],
+        "imagem": "fotos/10-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "10-3",
+        "nome": "Gaveta de dinheiro automática",
+        "precoReferenciaBRL": 289,
+        "recomendados": [
+          "10-1",
+          "10-2",
+          "10-4",
+          "10-5",
+          "10-6",
+          "10-7",
+          "10-8",
+          "10-9",
+          "10-10"
+        ],
+        "imagem": "fotos/10-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "10-4",
+        "nome": "Etiquetadora manual de preços",
+        "precoReferenciaBRL": 89,
+        "recomendados": [
+          "10-1",
+          "10-2",
+          "10-3",
+          "10-5",
+          "10-6",
+          "10-7",
+          "10-8",
+          "10-9",
+          "10-10"
+        ],
+        "imagem": "fotos/10-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "10-5",
+        "nome": "Expositor de balcão em acrílico",
+        "precoReferenciaBRL": 129,
+        "recomendados": [
+          "10-1",
+          "10-2",
+          "10-3",
+          "10-4",
+          "10-6",
+          "10-7",
+          "10-8",
+          "10-9",
+          "10-10"
+        ],
+        "imagem": "fotos/10-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "10-6",
+        "nome": "Bobina térmica para cupom",
+        "precoReferenciaBRL": 12,
+        "recomendados": [
+          "10-1",
+          "10-2",
+          "10-3",
+          "10-4",
+          "10-5",
+          "10-7",
+          "10-8",
+          "10-9",
+          "10-10"
+        ],
+        "imagem": "fotos/10-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "10-7",
+        "nome": "Kit caixas para envio",
+        "precoReferenciaBRL": 79,
+        "recomendados": [
+          "10-1",
+          "10-2",
+          "10-3",
+          "10-4",
+          "10-5",
+          "10-6",
+          "10-8",
+          "10-9",
+          "10-10"
+        ],
+        "imagem": "fotos/10-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "10-8",
+        "nome": "Balança comercial de bancada",
+        "precoReferenciaBRL": 279,
+        "recomendados": [
+          "10-1",
+          "10-2",
+          "10-3",
+          "10-4",
+          "10-5",
+          "10-6",
+          "10-7",
+          "10-9",
+          "10-10"
+        ],
+        "imagem": "fotos/10-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "10-9",
+        "nome": "Organizador de pedidos",
+        "precoReferenciaBRL": 42,
+        "recomendados": [
+          "10-1",
+          "10-2",
+          "10-3",
+          "10-4",
+          "10-5",
+          "10-6",
+          "10-7",
+          "10-8",
+          "10-10"
+        ],
+        "imagem": "fotos/10-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "10-10",
+        "nome": "Suporte de mesa para terminal",
+        "precoReferenciaBRL": 59,
+        "recomendados": [
+          "10-1",
+          "10-2",
+          "10-3",
+          "10-4",
+          "10-5",
+          "10-6",
+          "10-7",
+          "10-8",
+          "10-9"
+        ],
+        "imagem": "fotos/10-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Pet Shop",
+    "produtos": [
+      {
+        "id": "11-1",
+        "nome": "Cama lavável para cães",
+        "precoReferenciaBRL": 119,
+        "recomendados": [
+          "11-2",
+          "11-3",
+          "11-4",
+          "11-5",
+          "11-6",
+          "11-7",
+          "11-8",
+          "11-9",
+          "11-10"
+        ],
+        "imagem": "fotos/11-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "11-2",
+        "nome": "Arranhador com plataforma",
+        "precoReferenciaBRL": 159,
+        "recomendados": [
+          "11-1",
+          "11-3",
+          "11-4",
+          "11-5",
+          "11-6",
+          "11-7",
+          "11-8",
+          "11-9",
+          "11-10"
+        ],
+        "imagem": "fotos/11-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "11-3",
+        "nome": "Fonte de água para gatos 2 L",
+        "precoReferenciaBRL": 139,
+        "recomendados": [
+          "11-1",
+          "11-2",
+          "11-4",
+          "11-5",
+          "11-6",
+          "11-7",
+          "11-8",
+          "11-9",
+          "11-10"
+        ],
+        "imagem": "fotos/11-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "11-4",
+        "nome": "Guia com peitoral ajustável",
+        "precoReferenciaBRL": 69,
+        "recomendados": [
+          "11-1",
+          "11-2",
+          "11-3",
+          "11-5",
+          "11-6",
+          "11-7",
+          "11-8",
+          "11-9",
+          "11-10"
+        ],
+        "imagem": "fotos/11-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "11-5",
+        "nome": "Caixa de transporte ventilada",
+        "precoReferenciaBRL": 109,
+        "recomendados": [
+          "11-1",
+          "11-2",
+          "11-3",
+          "11-4",
+          "11-6",
+          "11-7",
+          "11-8",
+          "11-9",
+          "11-10"
+        ],
+        "imagem": "fotos/11-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "11-6",
+        "nome": "Pote de inox antiderrapante",
+        "precoReferenciaBRL": 35,
+        "recomendados": [
+          "11-1",
+          "11-2",
+          "11-3",
+          "11-4",
+          "11-5",
+          "11-7",
+          "11-8",
+          "11-9",
+          "11-10"
+        ],
+        "imagem": "fotos/11-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "11-7",
+        "nome": "Tapete higiênico 30 unidades",
+        "precoReferenciaBRL": 69,
+        "recomendados": [
+          "11-1",
+          "11-2",
+          "11-3",
+          "11-4",
+          "11-5",
+          "11-6",
+          "11-8",
+          "11-9",
+          "11-10"
+        ],
+        "imagem": "fotos/11-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "11-8",
+        "nome": "Escova removedora de pelos",
+        "precoReferenciaBRL": 39,
+        "recomendados": [
+          "11-1",
+          "11-2",
+          "11-3",
+          "11-4",
+          "11-5",
+          "11-6",
+          "11-7",
+          "11-9",
+          "11-10"
+        ],
+        "imagem": "fotos/11-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "11-9",
+        "nome": "Brinquedo dispensador de petiscos",
+        "precoReferenciaBRL": 49,
+        "recomendados": [
+          "11-1",
+          "11-2",
+          "11-3",
+          "11-4",
+          "11-5",
+          "11-6",
+          "11-7",
+          "11-8",
+          "11-10"
+        ],
+        "imagem": "fotos/11-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "11-10",
+        "nome": "Areia sanitária vegetal 4 kg",
+        "precoReferenciaBRL": 54,
+        "recomendados": [
+          "11-1",
+          "11-2",
+          "11-3",
+          "11-4",
+          "11-5",
+          "11-6",
+          "11-7",
+          "11-8",
+          "11-9"
+        ],
+        "imagem": "fotos/11-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Saúde",
+    "produtos": [
+      {
+        "id": "12-1",
+        "nome": "Termômetro digital",
+        "precoReferenciaBRL": 29,
+        "recomendados": [
+          "12-2",
+          "12-3",
+          "12-4",
+          "12-5",
+          "12-6",
+          "12-7",
+          "12-8",
+          "12-9",
+          "12-10"
+        ],
+        "imagem": "fotos/12-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "12-2",
+        "nome": "Medidor de pressão de braço",
+        "precoReferenciaBRL": 179,
+        "recomendados": [
+          "12-1",
+          "12-3",
+          "12-4",
+          "12-5",
+          "12-6",
+          "12-7",
+          "12-8",
+          "12-9",
+          "12-10"
+        ],
+        "imagem": "fotos/12-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "12-3",
+        "nome": "Oxímetro de dedo",
+        "precoReferenciaBRL": 89,
+        "recomendados": [
+          "12-1",
+          "12-2",
+          "12-4",
+          "12-5",
+          "12-6",
+          "12-7",
+          "12-8",
+          "12-9",
+          "12-10"
+        ],
+        "imagem": "fotos/12-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "12-4",
+        "nome": "Balança digital corporal",
+        "precoReferenciaBRL": 79,
+        "recomendados": [
+          "12-1",
+          "12-2",
+          "12-3",
+          "12-5",
+          "12-6",
+          "12-7",
+          "12-8",
+          "12-9",
+          "12-10"
+        ],
+        "imagem": "fotos/12-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "12-5",
+        "nome": "Bolsa térmica reutilizável",
+        "precoReferenciaBRL": 35,
+        "recomendados": [
+          "12-1",
+          "12-2",
+          "12-3",
+          "12-4",
+          "12-6",
+          "12-7",
+          "12-8",
+          "12-9",
+          "12-10"
+        ],
+        "imagem": "fotos/12-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "12-6",
+        "nome": "Organizador semanal de comprimidos",
+        "precoReferenciaBRL": 17,
+        "recomendados": [
+          "12-1",
+          "12-2",
+          "12-3",
+          "12-4",
+          "12-5",
+          "12-7",
+          "12-8",
+          "12-9",
+          "12-10"
+        ],
+        "imagem": "fotos/12-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "12-7",
+        "nome": "Umidificador ultrassônico 2 L",
+        "precoReferenciaBRL": 159,
+        "recomendados": [
+          "12-1",
+          "12-2",
+          "12-3",
+          "12-4",
+          "12-5",
+          "12-6",
+          "12-8",
+          "12-9",
+          "12-10"
+        ],
+        "imagem": "fotos/12-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "12-8",
+        "nome": "Almofada de apoio lombar",
+        "precoReferenciaBRL": 69,
+        "recomendados": [
+          "12-1",
+          "12-2",
+          "12-3",
+          "12-4",
+          "12-5",
+          "12-6",
+          "12-7",
+          "12-9",
+          "12-10"
+        ],
+        "imagem": "fotos/12-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "12-9",
+        "nome": "Garrafa graduada 1 L",
+        "precoReferenciaBRL": 39,
+        "recomendados": [
+          "12-1",
+          "12-2",
+          "12-3",
+          "12-4",
+          "12-5",
+          "12-6",
+          "12-7",
+          "12-8",
+          "12-10"
+        ],
+        "imagem": "fotos/12-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "12-10",
+        "nome": "Massageador manual de silicone",
+        "precoReferenciaBRL": 29,
+        "recomendados": [
+          "12-1",
+          "12-2",
+          "12-3",
+          "12-4",
+          "12-5",
+          "12-6",
+          "12-7",
+          "12-8",
+          "12-9"
+        ],
+        "imagem": "fotos/12-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Acessórios para Veículos",
+    "produtos": [
+      {
+        "id": "13-1",
+        "nome": "Suporte veicular para celular",
+        "precoReferenciaBRL": 55,
+        "recomendados": [
+          "13-2",
+          "13-3",
+          "13-4",
+          "13-5",
+          "13-6",
+          "13-7",
+          "13-8",
+          "13-9",
+          "13-10"
+        ],
+        "imagem": "fotos/13-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "13-2",
+        "nome": "Carregador automotivo USB-C",
+        "precoReferenciaBRL": 49,
+        "recomendados": [
+          "13-1",
+          "13-3",
+          "13-4",
+          "13-5",
+          "13-6",
+          "13-7",
+          "13-8",
+          "13-9",
+          "13-10"
+        ],
+        "imagem": "fotos/13-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "13-3",
+        "nome": "Câmera veicular dianteira",
+        "precoReferenciaBRL": 219,
+        "recomendados": [
+          "13-1",
+          "13-2",
+          "13-4",
+          "13-5",
+          "13-6",
+          "13-7",
+          "13-8",
+          "13-9",
+          "13-10"
+        ],
+        "imagem": "fotos/13-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "13-4",
+        "nome": "Kit tapetes universais",
+        "precoReferenciaBRL": 109,
+        "recomendados": [
+          "13-1",
+          "13-2",
+          "13-3",
+          "13-5",
+          "13-6",
+          "13-7",
+          "13-8",
+          "13-9",
+          "13-10"
+        ],
+        "imagem": "fotos/13-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "13-5",
+        "nome": "Capa protetora para para-brisa",
+        "precoReferenciaBRL": 49,
+        "recomendados": [
+          "13-1",
+          "13-2",
+          "13-3",
+          "13-4",
+          "13-6",
+          "13-7",
+          "13-8",
+          "13-9",
+          "13-10"
+        ],
+        "imagem": "fotos/13-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "13-6",
+        "nome": "Compressor portátil para pneus",
+        "precoReferenciaBRL": 169,
+        "recomendados": [
+          "13-1",
+          "13-2",
+          "13-3",
+          "13-4",
+          "13-5",
+          "13-7",
+          "13-8",
+          "13-9",
+          "13-10"
+        ],
+        "imagem": "fotos/13-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "13-7",
+        "nome": "Organizador de porta-malas",
+        "precoReferenciaBRL": 79,
+        "recomendados": [
+          "13-1",
+          "13-2",
+          "13-3",
+          "13-4",
+          "13-5",
+          "13-6",
+          "13-8",
+          "13-9",
+          "13-10"
+        ],
+        "imagem": "fotos/13-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "13-8",
+        "nome": "Manômetro digital para pneus",
+        "precoReferenciaBRL": 35,
+        "recomendados": [
+          "13-1",
+          "13-2",
+          "13-3",
+          "13-4",
+          "13-5",
+          "13-6",
+          "13-7",
+          "13-9",
+          "13-10"
+        ],
+        "imagem": "fotos/13-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "13-9",
+        "nome": "Kit panos de microfibra",
+        "precoReferenciaBRL": 29,
+        "recomendados": [
+          "13-1",
+          "13-2",
+          "13-3",
+          "13-4",
+          "13-5",
+          "13-6",
+          "13-7",
+          "13-8",
+          "13-10"
+        ],
+        "imagem": "fotos/13-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "13-10",
+        "nome": "Película protetora para maçaneta",
+        "precoReferenciaBRL": 29,
+        "recomendados": [
+          "13-1",
+          "13-2",
+          "13-3",
+          "13-4",
+          "13-5",
+          "13-6",
+          "13-7",
+          "13-8",
+          "13-9"
+        ],
+        "imagem": "fotos/13-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Beleza e Cuidado Pessoal",
+    "produtos": [
+      {
+        "id": "14-1",
+        "nome": "Pincel para base de cerdas sintéticas",
+        "precoReferenciaBRL": 35,
+        "recomendados": [
+          "14-2",
+          "14-3",
+          "14-4",
+          "14-5",
+          "14-6",
+          "14-7",
+          "14-8",
+          "14-9",
+          "14-10"
+        ],
+        "imagem": "fotos/14-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "14-2",
+        "nome": "Espelho de bancada com ampliação",
+        "precoReferenciaBRL": 79,
+        "recomendados": [
+          "14-1",
+          "14-3",
+          "14-4",
+          "14-5",
+          "14-6",
+          "14-7",
+          "14-8",
+          "14-9",
+          "14-10"
+        ],
+        "imagem": "fotos/14-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "14-3",
+        "nome": "Máscara de cílios preta",
+        "precoReferenciaBRL": 45,
+        "recomendados": [
+          "14-1",
+          "14-2",
+          "14-4",
+          "14-5",
+          "14-6",
+          "14-7",
+          "14-8",
+          "14-9",
+          "14-10"
+        ],
+        "imagem": "fotos/14-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "14-4",
+        "nome": "Paleta de sombras neutras",
+        "precoReferenciaBRL": 89,
+        "recomendados": [
+          "14-1",
+          "14-2",
+          "14-3",
+          "14-5",
+          "14-6",
+          "14-7",
+          "14-8",
+          "14-9",
+          "14-10"
+        ],
+        "imagem": "fotos/14-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "14-5",
+        "nome": "Batom cremoso vermelho",
+        "precoReferenciaBRL": 37,
+        "recomendados": [
+          "14-1",
+          "14-2",
+          "14-3",
+          "14-4",
+          "14-6",
+          "14-7",
+          "14-8",
+          "14-9",
+          "14-10"
+        ],
+        "imagem": "fotos/14-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "14-6",
+        "nome": "Esmalte rosa claro",
+        "precoReferenciaBRL": 16,
+        "recomendados": [
+          "14-1",
+          "14-2",
+          "14-3",
+          "14-4",
+          "14-5",
+          "14-7",
+          "14-8",
+          "14-9",
+          "14-10"
+        ],
+        "imagem": "fotos/14-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "14-7",
+        "nome": "Creme hidratante para mãos",
+        "precoReferenciaBRL": 29,
+        "recomendados": [
+          "14-1",
+          "14-2",
+          "14-3",
+          "14-4",
+          "14-5",
+          "14-6",
+          "14-8",
+          "14-9",
+          "14-10"
+        ],
+        "imagem": "fotos/14-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "14-8",
+        "nome": "Pente de dentes largos",
+        "precoReferenciaBRL": 14,
+        "recomendados": [
+          "14-1",
+          "14-2",
+          "14-3",
+          "14-4",
+          "14-5",
+          "14-6",
+          "14-7",
+          "14-9",
+          "14-10"
+        ],
+        "imagem": "fotos/14-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "14-9",
+        "nome": "Esponja de maquiagem",
+        "precoReferenciaBRL": 18,
+        "recomendados": [
+          "14-1",
+          "14-2",
+          "14-3",
+          "14-4",
+          "14-5",
+          "14-6",
+          "14-7",
+          "14-8",
+          "14-10"
+        ],
+        "imagem": "fotos/14-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "14-10",
+        "nome": "Necessaire impermeável",
+        "precoReferenciaBRL": 49,
+        "recomendados": [
+          "14-1",
+          "14-2",
+          "14-3",
+          "14-4",
+          "14-5",
+          "14-6",
+          "14-7",
+          "14-8",
+          "14-9"
+        ],
+        "imagem": "fotos/14-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Moda",
+    "produtos": [
+      {
+        "id": "15-1",
+        "nome": "Jaqueta jeans reta",
+        "precoReferenciaBRL": 199,
+        "recomendados": [
+          "15-2",
+          "15-3",
+          "15-4",
+          "15-5",
+          "15-6",
+          "15-7",
+          "15-8",
+          "15-9",
+          "15-10"
+        ],
+        "imagem": "fotos/15-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "15-2",
+        "nome": "Saia midi plissada",
+        "precoReferenciaBRL": 129,
+        "recomendados": [
+          "15-1",
+          "15-3",
+          "15-4",
+          "15-5",
+          "15-6",
+          "15-7",
+          "15-8",
+          "15-9",
+          "15-10"
+        ],
+        "imagem": "fotos/15-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "15-3",
+        "nome": "Calça chino de sarja",
+        "precoReferenciaBRL": 149,
+        "recomendados": [
+          "15-1",
+          "15-2",
+          "15-4",
+          "15-5",
+          "15-6",
+          "15-7",
+          "15-8",
+          "15-9",
+          "15-10"
+        ],
+        "imagem": "fotos/15-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "15-4",
+        "nome": "Camiseta de algodão",
+        "precoReferenciaBRL": 59,
+        "recomendados": [
+          "15-1",
+          "15-2",
+          "15-3",
+          "15-5",
+          "15-6",
+          "15-7",
+          "15-8",
+          "15-9",
+          "15-10"
+        ],
+        "imagem": "fotos/15-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "15-5",
+        "nome": "Camisa de linho",
+        "precoReferenciaBRL": 159,
+        "recomendados": [
+          "15-1",
+          "15-2",
+          "15-3",
+          "15-4",
+          "15-6",
+          "15-7",
+          "15-8",
+          "15-9",
+          "15-10"
+        ],
+        "imagem": "fotos/15-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "15-6",
+        "nome": "Vestido midi estampado",
+        "precoReferenciaBRL": 149,
+        "recomendados": [
+          "15-1",
+          "15-2",
+          "15-3",
+          "15-4",
+          "15-5",
+          "15-7",
+          "15-8",
+          "15-9",
+          "15-10"
+        ],
+        "imagem": "fotos/15-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "15-7",
+        "nome": "Blusa de tricô",
+        "precoReferenciaBRL": 119,
+        "recomendados": [
+          "15-1",
+          "15-2",
+          "15-3",
+          "15-4",
+          "15-5",
+          "15-6",
+          "15-8",
+          "15-9",
+          "15-10"
+        ],
+        "imagem": "fotos/15-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "15-8",
+        "nome": "Tênis casual de lona",
+        "precoReferenciaBRL": 139,
+        "recomendados": [
+          "15-1",
+          "15-2",
+          "15-3",
+          "15-4",
+          "15-5",
+          "15-6",
+          "15-7",
+          "15-9",
+          "15-10"
+        ],
+        "imagem": "fotos/15-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "15-9",
+        "nome": "Sandália de tiras",
+        "precoReferenciaBRL": 99,
+        "recomendados": [
+          "15-1",
+          "15-2",
+          "15-3",
+          "15-4",
+          "15-5",
+          "15-6",
+          "15-7",
+          "15-8",
+          "15-10"
+        ],
+        "imagem": "fotos/15-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "15-10",
+        "nome": "Bolsa transversal",
+        "precoReferenciaBRL": 89,
+        "recomendados": [
+          "15-1",
+          "15-2",
+          "15-3",
+          "15-4",
+          "15-5",
+          "15-6",
+          "15-7",
+          "15-8",
+          "15-9"
+        ],
+        "imagem": "fotos/15-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Bebês",
+    "produtos": [
+      {
+        "id": "16-1",
+        "nome": "Manta de algodão",
+        "precoReferenciaBRL": 49,
+        "recomendados": [
+          "16-2",
+          "16-3",
+          "16-4",
+          "16-5",
+          "16-6",
+          "16-7",
+          "16-8",
+          "16-9",
+          "16-10"
+        ],
+        "imagem": "fotos/16-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "16-2",
+        "nome": "Kit bodies manga curta",
+        "precoReferenciaBRL": 79,
+        "recomendados": [
+          "16-1",
+          "16-3",
+          "16-4",
+          "16-5",
+          "16-6",
+          "16-7",
+          "16-8",
+          "16-9",
+          "16-10"
+        ],
+        "imagem": "fotos/16-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "16-3",
+        "nome": "Toalha com capuz",
+        "precoReferenciaBRL": 59,
+        "recomendados": [
+          "16-1",
+          "16-2",
+          "16-4",
+          "16-5",
+          "16-6",
+          "16-7",
+          "16-8",
+          "16-9",
+          "16-10"
+        ],
+        "imagem": "fotos/16-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "16-4",
+        "nome": "Babador de silicone",
+        "precoReferenciaBRL": 35,
+        "recomendados": [
+          "16-1",
+          "16-2",
+          "16-3",
+          "16-5",
+          "16-6",
+          "16-7",
+          "16-8",
+          "16-9",
+          "16-10"
+        ],
+        "imagem": "fotos/16-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "16-5",
+        "nome": "Banheira infantil dobrável",
+        "precoReferenciaBRL": 149,
+        "recomendados": [
+          "16-1",
+          "16-2",
+          "16-3",
+          "16-4",
+          "16-6",
+          "16-7",
+          "16-8",
+          "16-9",
+          "16-10"
+        ],
+        "imagem": "fotos/16-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "16-6",
+        "nome": "Trocador portátil impermeável",
+        "precoReferenciaBRL": 49,
+        "recomendados": [
+          "16-1",
+          "16-2",
+          "16-3",
+          "16-4",
+          "16-5",
+          "16-7",
+          "16-8",
+          "16-9",
+          "16-10"
+        ],
+        "imagem": "fotos/16-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "16-7",
+        "nome": "Organizador para carrinho",
+        "precoReferenciaBRL": 45,
+        "recomendados": [
+          "16-1",
+          "16-2",
+          "16-3",
+          "16-4",
+          "16-5",
+          "16-6",
+          "16-8",
+          "16-9",
+          "16-10"
+        ],
+        "imagem": "fotos/16-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "16-8",
+        "nome": "Bolsa maternidade com divisórias",
+        "precoReferenciaBRL": 139,
+        "recomendados": [
+          "16-1",
+          "16-2",
+          "16-3",
+          "16-4",
+          "16-5",
+          "16-6",
+          "16-7",
+          "16-9",
+          "16-10"
+        ],
+        "imagem": "fotos/16-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "16-9",
+        "nome": "Copo infantil com alças",
+        "precoReferenciaBRL": 29,
+        "recomendados": [
+          "16-1",
+          "16-2",
+          "16-3",
+          "16-4",
+          "16-5",
+          "16-6",
+          "16-7",
+          "16-8",
+          "16-10"
+        ],
+        "imagem": "fotos/16-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "16-10",
+        "nome": "Mordedor texturizado",
+        "precoReferenciaBRL": 25,
+        "recomendados": [
+          "16-1",
+          "16-2",
+          "16-3",
+          "16-4",
+          "16-5",
+          "16-6",
+          "16-7",
+          "16-8",
+          "16-9"
+        ],
+        "imagem": "fotos/16-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Brinquedos",
+    "produtos": [
+      {
+        "id": "17-1",
+        "nome": "Blocos de montar 100 peças",
+        "precoReferenciaBRL": 89,
+        "recomendados": [
+          "17-2",
+          "17-3",
+          "17-4",
+          "17-5",
+          "17-6",
+          "17-7",
+          "17-8",
+          "17-9",
+          "17-10"
+        ],
+        "imagem": "fotos/17-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "17-2",
+        "nome": "Quebra-cabeça paisagens 500 peças",
+        "precoReferenciaBRL": 49,
+        "recomendados": [
+          "17-1",
+          "17-3",
+          "17-4",
+          "17-5",
+          "17-6",
+          "17-7",
+          "17-8",
+          "17-9",
+          "17-10"
+        ],
+        "imagem": "fotos/17-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "17-3",
+        "nome": "Jogo da memória animais",
+        "precoReferenciaBRL": 29,
+        "recomendados": [
+          "17-1",
+          "17-2",
+          "17-4",
+          "17-5",
+          "17-6",
+          "17-7",
+          "17-8",
+          "17-9",
+          "17-10"
+        ],
+        "imagem": "fotos/17-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "17-4",
+        "nome": "Massinha de modelar 6 cores",
+        "precoReferenciaBRL": 39,
+        "recomendados": [
+          "17-1",
+          "17-2",
+          "17-3",
+          "17-5",
+          "17-6",
+          "17-7",
+          "17-8",
+          "17-9",
+          "17-10"
+        ],
+        "imagem": "fotos/17-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "17-5",
+        "nome": "Carrinho de madeira",
+        "precoReferenciaBRL": 35,
+        "recomendados": [
+          "17-1",
+          "17-2",
+          "17-3",
+          "17-4",
+          "17-6",
+          "17-7",
+          "17-8",
+          "17-9",
+          "17-10"
+        ],
+        "imagem": "fotos/17-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "17-6",
+        "nome": "Kit de pintura infantil",
+        "precoReferenciaBRL": 49,
+        "recomendados": [
+          "17-1",
+          "17-2",
+          "17-3",
+          "17-4",
+          "17-5",
+          "17-7",
+          "17-8",
+          "17-9",
+          "17-10"
+        ],
+        "imagem": "fotos/17-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "17-7",
+        "nome": "Boneco articulado explorador",
+        "precoReferenciaBRL": 65,
+        "recomendados": [
+          "17-1",
+          "17-2",
+          "17-3",
+          "17-4",
+          "17-5",
+          "17-6",
+          "17-8",
+          "17-9",
+          "17-10"
+        ],
+        "imagem": "fotos/17-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "17-8",
+        "nome": "Jogo de tabuleiro corrida",
+        "precoReferenciaBRL": 79,
+        "recomendados": [
+          "17-1",
+          "17-2",
+          "17-3",
+          "17-4",
+          "17-5",
+          "17-6",
+          "17-7",
+          "17-9",
+          "17-10"
+        ],
+        "imagem": "fotos/17-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "17-9",
+        "nome": "Teclado musical infantil",
+        "precoReferenciaBRL": 109,
+        "recomendados": [
+          "17-1",
+          "17-2",
+          "17-3",
+          "17-4",
+          "17-5",
+          "17-6",
+          "17-7",
+          "17-8",
+          "17-10"
+        ],
+        "imagem": "fotos/17-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "17-10",
+        "nome": "Kit científico de cristais",
+        "precoReferenciaBRL": 55,
+        "recomendados": [
+          "17-1",
+          "17-2",
+          "17-3",
+          "17-4",
+          "17-5",
+          "17-6",
+          "17-7",
+          "17-8",
+          "17-9"
+        ],
+        "imagem": "fotos/17-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Livros",
+    "produtos": [
+      {
+        "id": "18-1",
+        "nome": "Guia de jardinagem em vasos",
+        "precoReferenciaBRL": 59,
+        "recomendados": [
+          "18-2",
+          "18-3",
+          "18-4",
+          "18-5",
+          "18-6",
+          "18-7",
+          "18-8",
+          "18-9",
+          "18-10"
+        ],
+        "imagem": "fotos/18-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "18-2",
+        "nome": "Receitas práticas para a semana",
+        "precoReferenciaBRL": 64,
+        "recomendados": [
+          "18-1",
+          "18-3",
+          "18-4",
+          "18-5",
+          "18-6",
+          "18-7",
+          "18-8",
+          "18-9",
+          "18-10"
+        ],
+        "imagem": "fotos/18-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "18-3",
+        "nome": "Introdução à fotografia digital",
+        "precoReferenciaBRL": 79,
+        "recomendados": [
+          "18-1",
+          "18-2",
+          "18-4",
+          "18-5",
+          "18-6",
+          "18-7",
+          "18-8",
+          "18-9",
+          "18-10"
+        ],
+        "imagem": "fotos/18-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "18-4",
+        "nome": "Contos brasileiros selecionados",
+        "precoReferenciaBRL": 45,
+        "recomendados": [
+          "18-1",
+          "18-2",
+          "18-3",
+          "18-5",
+          "18-6",
+          "18-7",
+          "18-8",
+          "18-9",
+          "18-10"
+        ],
+        "imagem": "fotos/18-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "18-5",
+        "nome": "Atlas ilustrado do espaço",
+        "precoReferenciaBRL": 89,
+        "recomendados": [
+          "18-1",
+          "18-2",
+          "18-3",
+          "18-4",
+          "18-6",
+          "18-7",
+          "18-8",
+          "18-9",
+          "18-10"
+        ],
+        "imagem": "fotos/18-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "18-6",
+        "nome": "Manual de marcenaria doméstica",
+        "precoReferenciaBRL": 74,
+        "recomendados": [
+          "18-1",
+          "18-2",
+          "18-3",
+          "18-4",
+          "18-5",
+          "18-7",
+          "18-8",
+          "18-9",
+          "18-10"
+        ],
+        "imagem": "fotos/18-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "18-7",
+        "nome": "Histórias para ler antes de dormir",
+        "precoReferenciaBRL": 52,
+        "recomendados": [
+          "18-1",
+          "18-2",
+          "18-3",
+          "18-4",
+          "18-5",
+          "18-6",
+          "18-8",
+          "18-9",
+          "18-10"
+        ],
+        "imagem": "fotos/18-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "18-8",
+        "nome": "Guia de finanças pessoais",
+        "precoReferenciaBRL": 54,
+        "recomendados": [
+          "18-1",
+          "18-2",
+          "18-3",
+          "18-4",
+          "18-5",
+          "18-6",
+          "18-7",
+          "18-9",
+          "18-10"
+        ],
+        "imagem": "fotos/18-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "18-9",
+        "nome": "Introdução ao desenho de observação",
+        "precoReferenciaBRL": 69,
+        "recomendados": [
+          "18-1",
+          "18-2",
+          "18-3",
+          "18-4",
+          "18-5",
+          "18-6",
+          "18-7",
+          "18-8",
+          "18-10"
+        ],
+        "imagem": "fotos/18-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "18-10",
+        "nome": "Caderno de exercícios de português",
+        "precoReferenciaBRL": 39,
+        "recomendados": [
+          "18-1",
+          "18-2",
+          "18-3",
+          "18-4",
+          "18-5",
+          "18-6",
+          "18-7",
+          "18-8",
+          "18-9"
+        ],
+        "imagem": "fotos/18-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Imóveis",
+    "produtos": [
+      {
+        "id": "19-1",
+        "nome": "Studio de 28 m²",
+        "precoReferenciaBRL": 215000,
+        "recomendados": [
+          "19-2",
+          "19-3",
+          "19-4",
+          "19-5",
+          "19-6",
+          "19-7",
+          "19-8",
+          "19-9",
+          "19-10"
+        ],
+        "imagem": "fotos/19-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "19-2",
+        "nome": "Apartamento de dois quartos 58 m²",
+        "precoReferenciaBRL": 330000,
+        "recomendados": [
+          "19-1",
+          "19-3",
+          "19-4",
+          "19-5",
+          "19-6",
+          "19-7",
+          "19-8",
+          "19-9",
+          "19-10"
+        ],
+        "imagem": "fotos/19-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "19-3",
+        "nome": "Casa térrea com quintal 95 m²",
+        "precoReferenciaBRL": 450000,
+        "recomendados": [
+          "19-1",
+          "19-2",
+          "19-4",
+          "19-5",
+          "19-6",
+          "19-7",
+          "19-8",
+          "19-9",
+          "19-10"
+        ],
+        "imagem": "fotos/19-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "19-4",
+        "nome": "Sala comercial de 35 m²",
+        "precoReferenciaBRL": 175000,
+        "recomendados": [
+          "19-1",
+          "19-2",
+          "19-3",
+          "19-5",
+          "19-6",
+          "19-7",
+          "19-8",
+          "19-9",
+          "19-10"
+        ],
+        "imagem": "fotos/19-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "19-5",
+        "nome": "Terreno residencial de 250 m²",
+        "precoReferenciaBRL": 145000,
+        "recomendados": [
+          "19-1",
+          "19-2",
+          "19-3",
+          "19-4",
+          "19-6",
+          "19-7",
+          "19-8",
+          "19-9",
+          "19-10"
+        ],
+        "imagem": "fotos/19-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "19-6",
+        "nome": "Cobertura duplex de 145 m²",
+        "precoReferenciaBRL": 890000,
+        "recomendados": [
+          "19-1",
+          "19-2",
+          "19-3",
+          "19-4",
+          "19-5",
+          "19-7",
+          "19-8",
+          "19-9",
+          "19-10"
+        ],
+        "imagem": "fotos/19-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "19-7",
+        "nome": "Sobrado de três quartos 118 m²",
+        "precoReferenciaBRL": 550000,
+        "recomendados": [
+          "19-1",
+          "19-2",
+          "19-3",
+          "19-4",
+          "19-5",
+          "19-6",
+          "19-8",
+          "19-9",
+          "19-10"
+        ],
+        "imagem": "fotos/19-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "19-8",
+        "nome": "Loja térrea de 62 m²",
+        "precoReferenciaBRL": 365000,
+        "recomendados": [
+          "19-1",
+          "19-2",
+          "19-3",
+          "19-4",
+          "19-5",
+          "19-6",
+          "19-7",
+          "19-9",
+          "19-10"
+        ],
+        "imagem": "fotos/19-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "19-9",
+        "nome": "Galpão de 400 m²",
+        "precoReferenciaBRL": 850000,
+        "recomendados": [
+          "19-1",
+          "19-2",
+          "19-3",
+          "19-4",
+          "19-5",
+          "19-6",
+          "19-7",
+          "19-8",
+          "19-10"
+        ],
+        "imagem": "fotos/19-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "19-10",
+        "nome": "Chácara de 1.200 m²",
+        "precoReferenciaBRL": 620000,
+        "recomendados": [
+          "19-1",
+          "19-2",
+          "19-3",
+          "19-4",
+          "19-5",
+          "19-6",
+          "19-7",
+          "19-8",
+          "19-9"
+        ],
+        "imagem": "fotos/19-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Internacional",
+    "produtos": [
+      {
+        "id": "20-1",
+        "nome": "Teclado mecânico compacto ANSI",
+        "precoReferenciaBRL": 279,
+        "recomendados": [
+          "20-2",
+          "20-3",
+          "20-4",
+          "20-5",
+          "20-6",
+          "20-7",
+          "20-8",
+          "20-9",
+          "20-10"
+        ],
+        "imagem": "fotos/20-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "20-2",
+        "nome": "Hub USB-C de seis portas",
+        "precoReferenciaBRL": 139,
+        "recomendados": [
+          "20-1",
+          "20-3",
+          "20-4",
+          "20-5",
+          "20-6",
+          "20-7",
+          "20-8",
+          "20-9",
+          "20-10"
+        ],
+        "imagem": "fotos/20-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "20-3",
+        "nome": "Caneta tinteiro ponta fina",
+        "precoReferenciaBRL": 77,
+        "recomendados": [
+          "20-1",
+          "20-2",
+          "20-4",
+          "20-5",
+          "20-6",
+          "20-7",
+          "20-8",
+          "20-9",
+          "20-10"
+        ],
+        "imagem": "fotos/20-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "20-4",
+        "nome": "Adaptador universal de tomada",
+        "precoReferenciaBRL": 79,
+        "recomendados": [
+          "20-1",
+          "20-2",
+          "20-3",
+          "20-5",
+          "20-6",
+          "20-7",
+          "20-8",
+          "20-9",
+          "20-10"
+        ],
+        "imagem": "fotos/20-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "20-5",
+        "nome": "Mini projetor portátil",
+        "precoReferenciaBRL": 425,
+        "recomendados": [
+          "20-1",
+          "20-2",
+          "20-3",
+          "20-4",
+          "20-6",
+          "20-7",
+          "20-8",
+          "20-9",
+          "20-10"
+        ],
+        "imagem": "fotos/20-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "20-6",
+        "nome": "Luminária de leitura recarregável",
+        "precoReferenciaBRL": 55,
+        "recomendados": [
+          "20-1",
+          "20-2",
+          "20-3",
+          "20-4",
+          "20-5",
+          "20-7",
+          "20-8",
+          "20-9",
+          "20-10"
+        ],
+        "imagem": "fotos/20-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "20-7",
+        "nome": "Organizador de cabos para viagem",
+        "precoReferenciaBRL": 46,
+        "recomendados": [
+          "20-1",
+          "20-2",
+          "20-3",
+          "20-4",
+          "20-5",
+          "20-6",
+          "20-8",
+          "20-9",
+          "20-10"
+        ],
+        "imagem": "fotos/20-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "20-8",
+        "nome": "Suporte articulado para tablet",
+        "precoReferenciaBRL": 89,
+        "recomendados": [
+          "20-1",
+          "20-2",
+          "20-3",
+          "20-4",
+          "20-5",
+          "20-6",
+          "20-7",
+          "20-9",
+          "20-10"
+        ],
+        "imagem": "fotos/20-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "20-9",
+        "nome": "Termômetro culinário com sonda",
+        "precoReferenciaBRL": 53,
+        "recomendados": [
+          "20-1",
+          "20-2",
+          "20-3",
+          "20-4",
+          "20-5",
+          "20-6",
+          "20-7",
+          "20-8",
+          "20-10"
+        ],
+        "imagem": "fotos/20-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "20-10",
+        "nome": "Organizador modular de mesa",
+        "precoReferenciaBRL": 79,
+        "recomendados": [
+          "20-1",
+          "20-2",
+          "20-3",
+          "20-4",
+          "20-5",
+          "20-6",
+          "20-7",
+          "20-8",
+          "20-9"
+        ],
+        "imagem": "fotos/20-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  },
+  {
+    "categoria": "Produtos Sustentáveis",
+    "produtos": [
+      {
+        "id": "21-1",
+        "nome": "Garrafa reutilizável de aço",
+        "precoReferenciaBRL": 79,
+        "recomendados": [
+          "21-2",
+          "21-3",
+          "21-4",
+          "21-5",
+          "21-6",
+          "21-7",
+          "21-8",
+          "21-9",
+          "21-10"
+        ],
+        "imagem": "fotos/21-1.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "21-2",
+        "nome": "Sacola dobrável de tecido",
+        "precoReferenciaBRL": 29,
+        "recomendados": [
+          "21-1",
+          "21-3",
+          "21-4",
+          "21-5",
+          "21-6",
+          "21-7",
+          "21-8",
+          "21-9",
+          "21-10"
+        ],
+        "imagem": "fotos/21-2.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "21-3",
+        "nome": "Filtro de café reutilizável",
+        "precoReferenciaBRL": 38,
+        "recomendados": [
+          "21-1",
+          "21-2",
+          "21-4",
+          "21-5",
+          "21-6",
+          "21-7",
+          "21-8",
+          "21-9",
+          "21-10"
+        ],
+        "imagem": "fotos/21-3.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "21-4",
+        "nome": "Composteira doméstica empilhável",
+        "precoReferenciaBRL": 179,
+        "recomendados": [
+          "21-1",
+          "21-2",
+          "21-3",
+          "21-5",
+          "21-6",
+          "21-7",
+          "21-8",
+          "21-9",
+          "21-10"
+        ],
+        "imagem": "fotos/21-4.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "21-5",
+        "nome": "Escova dental com cabo de bambu",
+        "precoReferenciaBRL": 15,
+        "recomendados": [
+          "21-1",
+          "21-2",
+          "21-3",
+          "21-4",
+          "21-6",
+          "21-7",
+          "21-8",
+          "21-9",
+          "21-10"
+        ],
+        "imagem": "fotos/21-5.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "21-6",
+        "nome": "Pote de vidro com tampa de bambu",
+        "precoReferenciaBRL": 45,
+        "recomendados": [
+          "21-1",
+          "21-2",
+          "21-3",
+          "21-4",
+          "21-5",
+          "21-7",
+          "21-8",
+          "21-9",
+          "21-10"
+        ],
+        "imagem": "fotos/21-6.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "21-7",
+        "nome": "Saco de tecido para hortifruti",
+        "precoReferenciaBRL": 25,
+        "recomendados": [
+          "21-1",
+          "21-2",
+          "21-3",
+          "21-4",
+          "21-5",
+          "21-6",
+          "21-8",
+          "21-9",
+          "21-10"
+        ],
+        "imagem": "fotos/21-7.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "21-8",
+        "nome": "Caderno de papel reciclado",
+        "precoReferenciaBRL": 32,
+        "recomendados": [
+          "21-1",
+          "21-2",
+          "21-3",
+          "21-4",
+          "21-5",
+          "21-6",
+          "21-7",
+          "21-9",
+          "21-10"
+        ],
+        "imagem": "fotos/21-8.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "21-9",
+        "nome": "Tapete de borracha reaproveitada",
+        "precoReferenciaBRL": 65,
+        "recomendados": [
+          "21-1",
+          "21-2",
+          "21-3",
+          "21-4",
+          "21-5",
+          "21-6",
+          "21-7",
+          "21-8",
+          "21-10"
+        ],
+        "imagem": "fotos/21-9.jpg",
+        "imagemIlustrativa": true
+      },
+      {
+        "id": "21-10",
+        "nome": "Estojo de tecido reaproveitado",
+        "precoReferenciaBRL": 29,
+        "recomendados": [
+          "21-1",
+          "21-2",
+          "21-3",
+          "21-4",
+          "21-5",
+          "21-6",
+          "21-7",
+          "21-8",
+          "21-9"
+        ],
+        "imagem": "fotos/21-10.jpg",
+        "imagemIlustrativa": true
+      }
+    ]
+  }
+]
